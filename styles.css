@@ -1,0 +1,213 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* FONDO */
+.fondo{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:linear-gradient(270deg,#c4dbdfda,#ccf1e5,#f6ff7c,#91ddae);
+  background-size:800% 800%;
+  animation:fondoMove 15s ease infinite;
+  z-index:-1;
+}
+
+@keyframes fondoMove{
+  0%{background-position:0%}
+  50%{background-position:100%}
+  100%{background-position:0%}
+}
+
+/* ENCABEZADO */
+header {
+  background-color: #13131f;
+  text-align: center;
+  padding: 40px 20px 20px;
+  border-bottom: 2px solid rgb(14, 73, 41);
+}
+
+header h1 {
+  font-size: 42px;
+  color: rgb(14, 73, 41);
+  letter-spacing: 2px;
+}
+
+.subtitulo {
+  color: #aaa;
+  font-size: 16px;
+  margin-top: 6px;
+}
+
+/* MENÚ */
+nav {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 1px solid rgb(24, 114, 69);
+  border-radius: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* HOVER EN ENLACES */
+nav a:hover {
+  background-color: rgb(24, 114, 69);
+  color: #0d0d1a;
+}
+
+/* SECCIONES */
+section {
+  max-width: 860px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 28px;
+  color: rgb(89, 107, 98);
+  margin-bottom: 20px;
+  border-left: 4px solid rgb(56, 99, 88);
+  padding-left: 12px;
+}
+
+/* PROYECTOS */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+ul a {
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 12px 20px;
+  background: #1a1a2e;
+  border-radius: 10px;
+  display: block;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+ul a:hover {
+  border-color: gold;
+  color: gold;
+}
+
+/* FORMULARIO */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+input, textarea {
+  background: #1a1a2e;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: gold;
+}
+
+textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+button {
+  background: gold;
+  color: #0d0d1a;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e6c200;
+  transform: scale(1.02);
+}
+
+/* GALERÍA DE MASCOTAS */
+.galeria-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+article.mascota {
+  background: #1a1a2e;
+  border-radius: 16px;
+  overflow: hidden;
+  width: 280px;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+article.mascota:hover {
+  border-color: gold;
+  transform: translateY(-6px);
+}
+
+article.mascota img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  /* SOMBRA Y BORDE opcional */
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.15);
+}
+
+article.mascota h3 {
+  color: gold;
+  padding: 14px 16px 6px;
+  font-size: 20px;
+}
+
+article.mascota p {
+  padding: 0 16px 16px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #13131f;
+  color: #666;
+  border-top: 1px solid #222;
+  margin-top: 60px;
+}
+
+footer a {
+  color: gold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
